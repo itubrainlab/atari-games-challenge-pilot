@@ -1,0 +1,20 @@
+name: PsychoAtariFramework
+type: game
+datatype: string
+sourceid: todo
+frequency: 150
+channels:
+  - { label: USERID, unit: string }
+  - { label: GYMID, unit: string }
+  - { label: TRIAL, unit: int }
+  - { label: MODE, unit: int }
+  - { label: DIFF, unit: int }
+  - { label: FRAME, unit: int }
+  - { label: ACTION, unit: string }
+  - { label: STIMES, unit: int }
+  - { label: TIMES, unit: int }
+  - { label: TERM, unit: int }
+  - { label: TRUNC, unit: int }
+custom:
+  - name: manufacturer
+    value: BrAInLab
