@@ -4,4 +4,31 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "ale-py>=0.10.1",
+    "causalgraphicalmodels>=0.0.4",
+    "cffi>=1.17.1",
+    "gymnasium >= 1.0.0",
+    "ipykernel>=6.29.5",
+    "ipywidgets>=8.1.7",
+    "mne>=1.9.0",
+    "numpyro>=0.17.0",
+    "opencv-python>=4.11.0.86",
+    "pandas>=2.2.3",
+    "pygame>=2.6.1",
+    "pymc>=5.20.1",
+    "pywin32>=308; sys_platform == 'windows'",
+    "pyxdf>=1.16.8",
+    "pyyaml>=6.0.2",
+    "seaborn>=0.13.2",
+]
+
+# [project.optional-dependencies]
+# brainlab = [
+#     "brainlabgp3",
+#     "brainlablsl",
+# ]
+
+[tool.uv.sources]
+# brainlablsl = { git = "https://github.itu.dk/brAInLab/recording-eye-tracking.git" }
+# brainlabgp3 = { git = "https://github.itu.dk/brAInLab/brainlabgp3.git" }

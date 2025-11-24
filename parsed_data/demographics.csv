@@ -1,0 +1,20 @@
+Gender,Age,"In a typical week, about how many days do you spend at least 30 minutes playing a video game?",On which platform do you usually play? (Check all that apply)
+Female,26.0000000000,2-3,"PC,Mobile/Tablet"
+Male,25.0000000000,4-5,PC
+Male,25.0000000000,2-3,"PC,Console"
+Female,32.0000000000,0-1,"PC,Console"
+Male,21.0000000000,2-3,PC
+Male,26.0000000000,4-5,PC
+Male,24.0000000000,0-1,Console
+Male,26.0000000000,6-7,PC
+Male,25.0000000000,4-5,PC
+Female,21.0000000000,2-3,"PC,Mobile/Tablet"
+Male,23.0000000000,4-5,Mobile/Tablet
+Female,25.0000000000,0-1,Other/None
+Female,21.0000000000,2-3,PC
+Male,19.0000000000,2-3,"PC,Mobile/Tablet"
+Female,24.0000000000,0-1,Mobile/Tablet
+Non-Binary,27.0000000000,2-3,"PC,Mobile/Tablet"
+Male,32.0000000000,2-3,"PC,Console"
+Female,25.0000000000,6-7,"PC,Console"
+Male,22.0000000000,6-7,Console
